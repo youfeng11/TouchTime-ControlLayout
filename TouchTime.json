@@ -1,0 +1,3571 @@
+{
+    "info": {
+        "name": {
+            "default": "TouchTime!",
+            "matchQueue": []
+        },
+        "author": {
+            "default": "YouFeng",
+            "matchQueue": [
+                {
+                    "language_tag": "zh-CN",
+                    "value": "由风"
+                }
+            ]
+        },
+        "description": {
+            "default": "https://github.com/youfeng11/TouchTime-ControlLayout\n简洁、美观、易用\n为 TouchController 用户制作，使用前请确保安装该模组\n用于 Zalith Launcher 2\n支持全键盘，包含部分知名模组的常用按键\n\nLICENSE: MIT License",
+            "matchQueue": []
+        },
+        "versionCode": 0,
+        "versionName": "0.1.0"
+    },
+    "layers": [
+        {
+            "name": "隐藏",
+            "uuid": "5d014baa7e8a",
+            "hide": false,
+            "visibilityType": "always",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "GUI",
+                        "matchQueue": []
+                    },
+                    "uuid": "7734bbdb1f964b6ea2",
+                    "position": {
+                        "x": 9800,
+                        "y": 10000
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 56.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "05cb99bcf78f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "switch_layer",
+                            "key": "6dc1011fb9f6"
+                        },
+                        {
+                            "type": "switch_layer",
+                            "key": "2cb21a4516ef"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "3a37eab60602"
+                        },
+                        {
+                            "type": "switch_layer",
+                            "key": "3b67c4a6b95b"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true
+                }
+            ]
+        },
+        {
+            "name": "全键盘",
+            "uuid": "3a37eab60602",
+            "hide": true,
+            "visibilityType": "always",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "Esc",
+                        "matchQueue": []
+                    },
+                    "uuid": "91db194c489443d390",
+                    "position": {
+                        "x": 2100,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_ESCAPE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F9",
+                        "matchQueue": []
+                    },
+                    "uuid": "3411b5c61a8845f3bc",
+                    "position": {
+                        "x": 5853,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F9"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F8",
+                        "matchQueue": []
+                    },
+                    "uuid": "52588e20aeba4e2995",
+                    "position": {
+                        "x": 5436,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F8"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F7",
+                        "matchQueue": []
+                    },
+                    "uuid": "c09171dc07264a9e9f",
+                    "position": {
+                        "x": 5019,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F7"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F5",
+                        "matchQueue": []
+                    },
+                    "uuid": "1ae043ebde9849d0a2",
+                    "position": {
+                        "x": 4185,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F5"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F6",
+                        "matchQueue": []
+                    },
+                    "uuid": "7197862a6d774b8c90",
+                    "position": {
+                        "x": 4602,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F6"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F4",
+                        "matchQueue": []
+                    },
+                    "uuid": "40a1f1518381417f8f",
+                    "position": {
+                        "x": 3768,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F4"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F3",
+                        "matchQueue": []
+                    },
+                    "uuid": "63fc52d2e3d844a3b3",
+                    "position": {
+                        "x": 3351,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F3"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F2",
+                        "matchQueue": []
+                    },
+                    "uuid": "23e1f7fae5df41fc9c",
+                    "position": {
+                        "x": 2934,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F2"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F1",
+                        "matchQueue": []
+                    },
+                    "uuid": "15895d5778af41a0bd",
+                    "position": {
+                        "x": 2517,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F12",
+                        "matchQueue": []
+                    },
+                    "uuid": "e527ac8f618a468b99",
+                    "position": {
+                        "x": 7104,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F12"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F11",
+                        "matchQueue": []
+                    },
+                    "uuid": "5ef94b125fd24c27af",
+                    "position": {
+                        "x": 6687,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F11"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F10",
+                        "matchQueue": []
+                    },
+                    "uuid": "dac4b08342cb438da0",
+                    "position": {
+                        "x": 6270,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F10"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "~",
+                        "matchQueue": []
+                    },
+                    "uuid": "de65b46588784e1e80",
+                    "position": {
+                        "x": 2100,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_GRAVE_ACCENT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Delete",
+                        "matchQueue": []
+                    },
+                    "uuid": "ef6375df587448edaf",
+                    "position": {
+                        "x": 7521,
+                        "y": 1600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_DELETE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "1",
+                        "matchQueue": []
+                    },
+                    "uuid": "04c18f7fa1654e89a2",
+                    "position": {
+                        "x": 2517,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "2",
+                        "matchQueue": []
+                    },
+                    "uuid": "492ffa1e64f740d7bd",
+                    "position": {
+                        "x": 2934,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_2"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "8",
+                        "matchQueue": []
+                    },
+                    "uuid": "fa1e9e9009ce444688",
+                    "position": {
+                        "x": 5436,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_8"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "7",
+                        "matchQueue": []
+                    },
+                    "uuid": "b7e20672e084470db8",
+                    "position": {
+                        "x": 5019,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_7"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "6",
+                        "matchQueue": []
+                    },
+                    "uuid": "770eb0e658f340c1b6",
+                    "position": {
+                        "x": 4602,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_6"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "5",
+                        "matchQueue": []
+                    },
+                    "uuid": "8c4a0dcd50854c4fbc",
+                    "position": {
+                        "x": 4185,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_5"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "4",
+                        "matchQueue": []
+                    },
+                    "uuid": "add1b2ed6d4249dcae",
+                    "position": {
+                        "x": 3768,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_4"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "3",
+                        "matchQueue": []
+                    },
+                    "uuid": "9d3cc62b2a604ea8ae",
+                    "position": {
+                        "x": 3351,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_3"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "+",
+                        "matchQueue": []
+                    },
+                    "uuid": "75bfad43992b4f09b9",
+                    "position": {
+                        "x": 7104,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_EQUAL"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "-",
+                        "matchQueue": []
+                    },
+                    "uuid": "7326f798b62846c395",
+                    "position": {
+                        "x": 6687,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_MINUS"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "0",
+                        "matchQueue": []
+                    },
+                    "uuid": "5e95a771b18940cfa0",
+                    "position": {
+                        "x": 6270,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_0"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "9",
+                        "matchQueue": []
+                    },
+                    "uuid": "84592e8f17314340a0",
+                    "position": {
+                        "x": 5853,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_9"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "←",
+                        "matchQueue": []
+                    },
+                    "uuid": "33d28ea5abf640129c",
+                    "position": {
+                        "x": 7521,
+                        "y": 2550
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_BACKSPACE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Tab",
+                        "matchQueue": []
+                    },
+                    "uuid": "e2328cfebed649d8b8",
+                    "position": {
+                        "x": 2100,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_TAB"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Y",
+                        "matchQueue": []
+                    },
+                    "uuid": "62afdfe20dcc4e4797",
+                    "position": {
+                        "x": 4602,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_Y"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "T",
+                        "matchQueue": []
+                    },
+                    "uuid": "98811966ec6f473a91",
+                    "position": {
+                        "x": 4185,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_T"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "R",
+                        "matchQueue": []
+                    },
+                    "uuid": "36fd9a52b154445faf",
+                    "position": {
+                        "x": 3768,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_R"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "E",
+                        "matchQueue": []
+                    },
+                    "uuid": "4cce64bbbef04a36bf",
+                    "position": {
+                        "x": 3351,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_E"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "W",
+                        "matchQueue": []
+                    },
+                    "uuid": "7f51b15c83f94edfb9",
+                    "position": {
+                        "x": 2934,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_W"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Q",
+                        "matchQueue": []
+                    },
+                    "uuid": "7f87e920480c47c494",
+                    "position": {
+                        "x": 2517,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_Q"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "[",
+                        "matchQueue": []
+                    },
+                    "uuid": "e7f9f46e193e47c78f",
+                    "position": {
+                        "x": 6687,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_BRACKET"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "P",
+                        "matchQueue": []
+                    },
+                    "uuid": "426f8c890186472ab5",
+                    "position": {
+                        "x": 6270,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_P"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "O",
+                        "matchQueue": []
+                    },
+                    "uuid": "1774118c2c8b44ccbd",
+                    "position": {
+                        "x": 5853,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_O"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "I",
+                        "matchQueue": []
+                    },
+                    "uuid": "8a31bdfc97274af78a",
+                    "position": {
+                        "x": 5436,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_I"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "U",
+                        "matchQueue": []
+                    },
+                    "uuid": "a9228aef5a634406a8",
+                    "position": {
+                        "x": 5019,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_U"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "\\",
+                        "matchQueue": []
+                    },
+                    "uuid": "92f8748795db4c7280",
+                    "position": {
+                        "x": 7521,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_BACKSLASH"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "]",
+                        "matchQueue": []
+                    },
+                    "uuid": "2c35a075c37e4b56bf",
+                    "position": {
+                        "x": 7104,
+                        "y": 3500
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_RIGHT_BRACKET"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Enter",
+                        "matchQueue": []
+                    },
+                    "uuid": "55e29a9509ae4d4aaf",
+                    "position": {
+                        "x": 7413,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 800,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_ENTER"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "'",
+                        "matchQueue": []
+                    },
+                    "uuid": "c5c0d051d01845da9d",
+                    "position": {
+                        "x": 6687,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_APOSTROPHE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": ";",
+                        "matchQueue": []
+                    },
+                    "uuid": "d985f7d860ba4acf85",
+                    "position": {
+                        "x": 6270,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_SEMICOLON"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "L",
+                        "matchQueue": []
+                    },
+                    "uuid": "06f6e1d67ea34daf81",
+                    "position": {
+                        "x": 5853,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_L"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "K",
+                        "matchQueue": []
+                    },
+                    "uuid": "18397fb2c8a34e7bbf",
+                    "position": {
+                        "x": 5436,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_K"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "J",
+                        "matchQueue": []
+                    },
+                    "uuid": "d34220cc320140b795",
+                    "position": {
+                        "x": 5019,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_J"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "H",
+                        "matchQueue": []
+                    },
+                    "uuid": "58b6c0e1e3424c7eaf",
+                    "position": {
+                        "x": 4602,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_H"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "G",
+                        "matchQueue": []
+                    },
+                    "uuid": "4dc6cf6a30874dbb8d",
+                    "position": {
+                        "x": 4185,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_G"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F",
+                        "matchQueue": []
+                    },
+                    "uuid": "646eae425ba440d0b3",
+                    "position": {
+                        "x": 3768,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "D",
+                        "matchQueue": []
+                    },
+                    "uuid": "a4780203460f4178a2",
+                    "position": {
+                        "x": 3351,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_D"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "S",
+                        "matchQueue": []
+                    },
+                    "uuid": "cda051ccd39b409d96",
+                    "position": {
+                        "x": 2934,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_S"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "A",
+                        "matchQueue": []
+                    },
+                    "uuid": "15ba500089734a3185",
+                    "position": {
+                        "x": 2517,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_A"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Capslock",
+                        "matchQueue": []
+                    },
+                    "uuid": "3953a11c76b7465bae",
+                    "position": {
+                        "x": 2100,
+                        "y": 4450
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_CAPS_LOCK"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Shift",
+                        "matchQueue": []
+                    },
+                    "uuid": "c398b5362b004979b3",
+                    "position": {
+                        "x": 7521,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_RIGHT_SHIFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Shift",
+                        "matchQueue": []
+                    },
+                    "uuid": "58afb9fe86f0400b9f",
+                    "position": {
+                        "x": 2191,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 800,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_SHIFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "N",
+                        "matchQueue": []
+                    },
+                    "uuid": "81784908906e4fe4ae",
+                    "position": {
+                        "x": 5019,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_N"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Ctrl",
+                        "matchQueue": []
+                    },
+                    "uuid": "c3f69e68b0ed4e89b0",
+                    "position": {
+                        "x": 6270,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_RIGHT_CONTROL"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Alt",
+                        "matchQueue": []
+                    },
+                    "uuid": "8eb80144b40d47878a",
+                    "position": {
+                        "x": 2517,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_ALT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Ctrl",
+                        "matchQueue": []
+                    },
+                    "uuid": "16846e825e7147cf9d",
+                    "position": {
+                        "x": 2100,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_CONTROL"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "/",
+                        "matchQueue": []
+                    },
+                    "uuid": "a856a64f15e44205b1",
+                    "position": {
+                        "x": 6687,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_SLASH"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": ".",
+                        "matchQueue": []
+                    },
+                    "uuid": "61c465e5c380450d89",
+                    "position": {
+                        "x": 6270,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_PERIOD"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "M",
+                        "matchQueue": []
+                    },
+                    "uuid": "62fde6e6f15940709d",
+                    "position": {
+                        "x": 5436,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_M"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": ",",
+                        "matchQueue": []
+                    },
+                    "uuid": "214e2ad147f34a8ea7",
+                    "position": {
+                        "x": 5853,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_COMMA"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "B",
+                        "matchQueue": []
+                    },
+                    "uuid": "2ea24e2e6890446a98",
+                    "position": {
+                        "x": 4602,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_B"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "V",
+                        "matchQueue": []
+                    },
+                    "uuid": "5a9f72e8ae4a4a118a",
+                    "position": {
+                        "x": 4185,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_V"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "C",
+                        "matchQueue": []
+                    },
+                    "uuid": "fa5c3f8ecefe4eb084",
+                    "position": {
+                        "x": 3768,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_C"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "X",
+                        "matchQueue": []
+                    },
+                    "uuid": "2427b6a00aaa43f9a7",
+                    "position": {
+                        "x": 3351,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_X"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Z",
+                        "matchQueue": []
+                    },
+                    "uuid": "4a03240e9b3c47239c",
+                    "position": {
+                        "x": 2934,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_Z"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Alt",
+                        "matchQueue": []
+                    },
+                    "uuid": "65881b7625ef48e690",
+                    "position": {
+                        "x": 5853,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_RIGHT_ALT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Space",
+                        "matchQueue": []
+                    },
+                    "uuid": "c63016669c0645ac96",
+                    "position": {
+                        "x": 3915,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 2800,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_SPACE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "←",
+                        "matchQueue": []
+                    },
+                    "uuid": "12820305a3f142cdb7",
+                    "position": {
+                        "x": 6687,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "→",
+                        "matchQueue": []
+                    },
+                    "uuid": "d7ea90b4748f43919f",
+                    "position": {
+                        "x": 7521,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_RIGHT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "↑",
+                        "matchQueue": []
+                    },
+                    "uuid": "7e4137ea865046589c",
+                    "position": {
+                        "x": 7104,
+                        "y": 5400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_UP"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "↓",
+                        "matchQueue": []
+                    },
+                    "uuid": "4d91f56f4a50405f81",
+                    "position": {
+                        "x": 7104,
+                        "y": 6350
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 400,
+                        "heightPercentage": 400,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_DOWN"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ],
+            "textBoxes": [
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "ccca13e2e446424081",
+                    "position": {
+                        "x": 4575,
+                        "y": 3025
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50.0,
+                        "heightDp": 50.0,
+                        "widthPercentage": 5700,
+                        "heightPercentage": 2500,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "1c0cf898249f",
+                    "visibilityType": "always"
+                }
+            ]
+        },
+        {
+            "name": "游戏内",
+            "uuid": "6dc1011fb9f6",
+            "hide": false,
+            "visibilityType": "in_game",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "~",
+                        "matchQueue": []
+                    },
+                    "uuid": "21689b2966204bc591",
+                    "position": {
+                        "x": 800,
+                        "y": 2400
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 16.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "05cb99bcf78f",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_GRAVE_ACCENT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Q",
+                        "matchQueue": []
+                    },
+                    "uuid": "627752ff609a42749f",
+                    "position": {
+                        "x": 8000,
+                        "y": 10000
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "05cb99bcf78f",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_Q"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "T",
+                        "matchQueue": []
+                    },
+                    "uuid": "b7147ce49c6e4698b9",
+                    "position": {
+                        "x": 3599,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "7d70cff69405",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_T"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F5",
+                        "matchQueue": []
+                    },
+                    "uuid": "8932cdd0cf8d496ca2",
+                    "position": {
+                        "x": 2800,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "6ac97158494c",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F5"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ]
+        },
+        {
+            "name": "游戏外",
+            "uuid": "3b67c4a6b95b",
+            "hide": false,
+            "visibilityType": "in_menu",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "A",
+                        "matchQueue": []
+                    },
+                    "uuid": "b48e5feafe4e42f091",
+                    "position": {
+                        "x": 6690,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_A"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "W",
+                        "matchQueue": []
+                    },
+                    "uuid": "995c228ea43b46ca96",
+                    "position": {
+                        "x": 6000,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "6ac97158494c",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_W"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "R",
+                        "matchQueue": []
+                    },
+                    "uuid": "1ddd1b468f1d4b8d8b",
+                    "position": {
+                        "x": 7380,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_R"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "U",
+                        "matchQueue": []
+                    },
+                    "uuid": "1357a045b3a74178b6",
+                    "position": {
+                        "x": 8070,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "7d70cff69405",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_U"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ]
+        },
+        {
+            "name": "基本",
+            "uuid": "2cb21a4516ef",
+            "hide": false,
+            "visibilityType": "always",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "<",
+                        "matchQueue": []
+                    },
+                    "uuid": "584a933129b14f5eac",
+                    "position": {
+                        "x": 200,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "6ac97158494c",
+                    "textAlignment": "Center",
+                    "textBold": true,
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_ESCAPE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "⌨",
+                        "matchQueue": []
+                    },
+                    "uuid": "e7a97e7b341e4e7294",
+                    "position": {
+                        "x": 9001,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "6ac97158494c",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.switch_ime"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "⚙",
+                        "matchQueue": []
+                    },
+                    "uuid": "0de12748893f471480",
+                    "position": {
+                        "x": 9800,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "7d70cff69405",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.switch_menu"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Shift",
+                        "matchQueue": []
+                    },
+                    "uuid": "24770054332b4633b5",
+                    "position": {
+                        "x": 10000,
+                        "y": 2600
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 56.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "bf853c241b18",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_SHIFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true
+                },
+                {
+                    "text": {
+                        "default": "Ctrl",
+                        "matchQueue": []
+                    },
+                    "uuid": "47a12bf2a78c4b4ab7",
+                    "position": {
+                        "x": 10000,
+                        "y": 4226
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 56.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_CONTROL"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true
+                },
+                {
+                    "text": {
+                        "default": "Alt",
+                        "matchQueue": []
+                    },
+                    "uuid": "93acd1e2f42d4b37aa",
+                    "position": {
+                        "x": 10000,
+                        "y": 5852
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 56.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_ALT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true
+                },
+                {
+                    "text": {
+                        "default": "Tab",
+                        "matchQueue": []
+                    },
+                    "uuid": "06fd245163534bee89",
+                    "position": {
+                        "x": 10000,
+                        "y": 7478
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 14.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1400,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "a5832e3b340d",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_TAB"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "F3",
+                        "matchQueue": []
+                    },
+                    "uuid": "7062ee41380e4c3081",
+                    "position": {
+                        "x": 999,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F3"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "⌨",
+                        "matchQueue": []
+                    },
+                    "uuid": "4ec9d3f42d5549989a",
+                    "position": {
+                        "x": 1798,
+                        "y": 0
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "7d70cff69405",
+                    "textAlignment": "Center",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "switch_layer",
+                            "key": "3a37eab60602"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "◇",
+                        "matchQueue": []
+                    },
+                    "uuid": "07228d03bbf34e09a9",
+                    "position": {
+                        "x": 7508,
+                        "y": 1671
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "740bf0374f83",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "GLFW_MOUSE_BUTTON_MIDDLE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "△",
+                        "matchQueue": []
+                    },
+                    "uuid": "1920bebea18d4ccfbd",
+                    "position": {
+                        "x": 6709,
+                        "y": 1671
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "6ac97158494c",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.scroll_up"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "▽",
+                        "matchQueue": []
+                    },
+                    "uuid": "acd7ada04273433bb9",
+                    "position": {
+                        "x": 8307,
+                        "y": 1671
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 64.0,
+                        "heightDp": 56.0,
+                        "widthPercentage": 1600,
+                        "heightPercentage": 1400,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "7d70cff69405",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.scroll_down"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ]
+        }
+    ],
+    "styles": [
+        {
+            "name": "中",
+            "uuid": "740bf0374f83",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "右",
+            "uuid": "7d70cff69405",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 56.0,
+                    "bottomEnd": 56.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 24.0,
+                    "bottomEnd": 24.0,
+                    "bottomStart": 0.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "圆",
+            "uuid": "05cb99bcf78f",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 64.0,
+                    "topEnd": 64.0,
+                    "bottomEnd": 64.0,
+                    "bottomStart": 64.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 24.0,
+                    "topEnd": 24.0,
+                    "bottomEnd": 24.0,
+                    "bottomStart": 24.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "左",
+            "uuid": "6ac97158494c",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 64.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 64.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 24.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 24.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "上",
+            "uuid": "bf853c241b18",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 64.0,
+                    "topEnd": 64.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 24.0,
+                    "topEnd": 24.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "下",
+            "uuid": "a5832e3b340d",
+            "animateSwap": true,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 64.0,
+                    "bottomStart": 64.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 24.0,
+                    "bottomStart": 24.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        },
+        {
+            "name": "全键盘",
+            "uuid": "1c0cf898249f",
+            "animateSwap": false,
+            "lightStyle": {
+                "alpha": 0.64,
+                "pressedAlpha": 0.8,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "fontSize": 10,
+                "pressedFontSize": 10,
+                "borderWidth": 1,
+                "pressedBorderWidth": 0,
+                "borderColor": 6989586617384042496,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 24.0,
+                    "topEnd": 24.0,
+                    "bottomEnd": 24.0,
+                    "bottomStart": 24.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 24.0,
+                    "topEnd": 24.0,
+                    "bottomEnd": 24.0,
+                    "bottomStart": 24.0
+                }
+            },
+            "darkStyle": {
+                "alpha": 1.0,
+                "pressedAlpha": 1.0,
+                "backgroundColor": -9223372036854775808,
+                "pressedBackgroundColor": -5510004026390872064,
+                "contentColor": -4294967296,
+                "pressedContentColor": -4294967296,
+                "borderWidth": 0,
+                "pressedBorderWidth": 0,
+                "borderColor": -4294967296,
+                "pressedBorderColor": -4294967296,
+                "borderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                },
+                "pressedBorderRadius": {
+                    "topStart": 0.0,
+                    "topEnd": 0.0,
+                    "bottomEnd": 0.0,
+                    "bottomStart": 0.0
+                }
+            }
+        }
+    ],
+    "editorVersion": 11
+}
